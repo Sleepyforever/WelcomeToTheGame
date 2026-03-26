@@ -1,0 +1,34 @@
+.home {
+    background-image: url("images/Welcome-To-The-Game-review-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.redroom {
+    background-color: black;
+}
+
+.options {
+    background-color: black;
+}
+
+
+.darkweb1 {
+    background-color: rgb(27, 26, 26);
+}
+
+.Cannabis {
+    background-color: greenyellow;
+}
+
+.Bunker {
+    background-image: url("images/bunker.jpg");
+    background-size: cover;
+}
+
+.TheEnd {
+    background-color: black;
+}
+.BLACKHOST {
+    background-color: black;
+}

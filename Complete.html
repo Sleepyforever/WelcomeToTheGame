@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <body class="BLACKHOST"></body>
+  </head>
+  <body>
+    <div class="flex gap-2 p-2">
+      <a
+        href="DeepWebWiki.html"
+        class="flex items-center justify-center w-8 h-8 bg-white rounded-full text-gray-500 hover:bg-gray-100"
+        >←</a
+      >
+      <div
+        class="flex-grow bg-gray-100 rounded px-3 py-1 text-sm text-gray-500"
+      >
+        https://66e1747ca7b8c4f0-48efe19d69269758.ann
+      </div>
+    </div>
+
+    <h1 class="text-3xl mb-6">Enter the secret sentence</h1>
+
+    <input
+      id="secretInput"
+      type="text"
+      placeholder="Type here..."
+      class="w-full max-w-md px-4 py-2 rounded text-black focus:outline-none focus:ring-2 focus:ring-blue-500"
+    />
+
+    <button
+      id="goButton"
+      disabled
+      class="mt-4 px-6 py-2 bg-stone-600 rounded disabled:opacity-50 hover:bg-blue-700 transition-colors"
+    >
+      Go
+    </button>
+
+    <audio
+      id="bgAudio"
+      src="audio/Old TV static - CSX2000.mp3"
+      autoplay
+      loop
+    ></audio>
+  </body>
+</html>
